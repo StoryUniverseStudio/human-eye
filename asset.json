@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "human-eye",
+  "title": "Human eye",
+  "description": "An adjustable human eye for Blender, with a real iris and cornea, and the line of tears along the lower lid.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/human-eye",
+  "tags": ["anatomy", "character", "cornea", "eye", "human", "iris", "tear"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Human eye",
+        "kind": "node_group",
+        "file": "Human eye.blend",
+        "settings": [
+          {"name": "Diameter", "type": "number", "unit": "m", "default": 0.024, "min": 0.02, "max": 0.028},
+          {"name": "Cornea width", "type": "number", "unit": "m", "default": 0.0117, "min": 0.009, "max": 0.014},
+          {
+            "name": "Cornea bulge",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0011,
+            "min": 0.0005,
+            "max": 0.002,
+            "description": "How far it stands out beyond the round of the eye"
+          },
+          {"name": "Pupil", "type": "number", "unit": "m", "default": 0.0035, "min": 0.0015, "max": 0.008},
+          {
+            "name": "Segments",
+            "type": "integer",
+            "default": 128,
+            "min": 16,
+            "max": 512,
+            "description": "At most 48 at Standard and 20 at Background"
+          },
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          }
+        ],
+        "slots": ["Sclera", "Cornea", "Iris", "Pupil material"]
+      },
+      {"name": "Human eye", "kind": "object", "file": "Human eye.blend"},
+      {
+        "name": "Tear line",
+        "kind": "node_group",
+        "file": "Tear line.blend",
+        "settings": [
+          {"name": "Body", "type": "object", "description": "The Human body to sit on"},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          },
+          {"name": "Width", "type": "number", "unit": "m", "default": 0.0007, "min": 0.0002, "max": 0.002}
+        ],
+        "slots": ["Water"]
+      }
+    ]
+  }
+}

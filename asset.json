@@ -4,7 +4,7 @@
   "name": "human-eye",
   "title": "Human eye",
   "description": "An adjustable human eye for Blender, with a real iris and cornea, and the line of tears along the lower lid.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-eye",
@@ -18,7 +18,7 @@
         "kind": "node_group",
         "file": "Human eye.blend",
         "settings": [
-          {"name": "Diameter", "type": "number", "unit": "m", "default": 0.024, "min": 0.02, "max": 0.028},
+          {"name": "Diameter", "type": "number", "unit": "m", "default": 0.024, "min": 0.014, "max": 0.028},
           {"name": "Cornea width", "type": "number", "unit": "m", "default": 0.0117, "min": 0.009, "max": 0.014},
           {
             "name": "Cornea bulge",

@@ -19,7 +19,7 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 
 | Setting | What it does | Range |
 |---|---|---|
-| Diameter |  | 20 to 28 mm |
+| Diameter | About 24 mm for an adult and 21 mm at age 2 | 14 to 28 mm |
 | Cornea width |  | 9 to 14 mm |
 | Cornea bulge | How far it stands out beyond the round of the eye | 0.5 to 2 mm |
 | Pupil |  | 1.5 to 8 mm |
@@ -65,4 +65,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** Diameter now goes down to 14 mm, for children
 - **1.0.0:** first version

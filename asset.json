@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "human-eye",
   "title": "Human eye",
   "description": "An adjustable human eye for Blender, with a real iris and cornea, and the line of tears along the lower lid.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-eye",
@@ -67,5 +67,30 @@
         "slots": ["Water"]
       }
     ]
-  }
+  },
+  "presets": [
+    {"id": "adult-eye", "name": "Adult eye", "offer": {"kind": "node_group", "name": "Human eye"}, "settings": {}, "open": true},
+    {
+      "id": "newborn-eye",
+      "name": "Newborn eye",
+      "offer": {"kind": "node_group", "name": "Human eye"},
+      "settings": {"Diameter": 0.017, "Cornea width": 0.01},
+      "open": true
+    },
+    {
+      "id": "wide-pupil",
+      "name": "Wide pupil",
+      "offer": {"kind": "node_group", "name": "Human eye"},
+      "settings": {"Pupil": 0.007},
+      "open": true
+    },
+    {
+      "id": "small-pupil",
+      "name": "Small pupil",
+      "offer": {"kind": "node_group", "name": "Human eye"},
+      "settings": {"Pupil": 0.002},
+      "open": true
+    }
+  ],
+  "movement": [{"offer": {"kind": "node_group", "name": "Human eye"}, "setting": "Pupil", "kind": "shape", "about": "It opens in the dark"}]
 }

@@ -38,6 +38,23 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 
 **Material slots:** Water.
 
+## Common eyes
+
+These are settings, not finished files. Each one is under `presets` in [asset.json](asset.json), so you can set the same numbers yourself, or have a finished shape made. For that you need [Asset format](https://github.com/StoryUniverseStudio/asset-format) in a folder beside this one:
+
+```
+blender -b --factory-startup --python-exit-code 1 -P ../asset-format/compile.py -- asset.json --library .. --make "adult-eye:Hero"
+```
+
+They have plain colours. The real ones are in [Eye materials](https://github.com/StoryUniverseStudio/eye-materials).
+
+| Name | Settings |
+|---|---|
+| Adult eye | The starting values |
+| Newborn eye | Diameter 17 mm, Cornea width 10 mm |
+| Wide pupil | Pupil 7 mm |
+| Small pupil | Pupil 2 mm |
+
 ## Limits
 
 - Turn the eye by turning its object.
@@ -65,5 +82,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** adds common eyes under `presets`, and lists Pupil as a setting that moves. The material slots start with plain colours instead of empty. The shape and settings are the same. The script that makes it is now in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring)
 - **1.1.0:** Diameter now goes down to 14 mm, for children
 - **1.0.0:** first version
